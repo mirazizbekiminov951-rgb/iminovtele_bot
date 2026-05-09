@@ -1,8 +1,10 @@
 import telebot
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 import os
-
+from dotenv import load_dotenv
+load_dotenv()
 TOKEN = os.getenv("8700223749:AAGLiLp2tdaQ_fSAeD8bmEiDMDWjlZbR9uc")
+
 bot = telebot.TeleBot(TOKEN)
 
 rasm1 = "static/htmlrasm.png"
